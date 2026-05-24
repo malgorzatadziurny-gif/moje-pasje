@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje Niezwykłe Pasje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Świat Moich Pasji</h1>
+        <div class="header-controls">
+            <button onclick="let c=document.getElementById('v'); c.innerText=parseInt(c.innerText)+1;" id="theme-toggle" style="background:#d32f2f; margin-right:10px;">Kliknij Odwiedziny 👍 (<span id="v">1</span>)</button>
+            <button onclick="document.body.classList.toggle('dark-mode')" id="theme-toggle">Zmień tryb 🌙/☀️</button>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#o-mnie" class="nav-btn">O mnie</a>
+        <a href="#galeria" class="nav-btn">Zdjęcia</a>
+        <a href="#filmy" class="nav-btn">Filmy</a>
+        <a href="#poradnik" class="nav-btn">Poradnik Cosplay</a>
+        <a href="#pajaki" class="nav-btn">Niebezpieczne Pająki</a>
+        <a href="#tornada" class="nav-btn">Historie i Tornada</a>
+        <a href="#galeria-tornad" class="nav-btn">Zdjęcia Tornad</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- SEKCOJA 1: O MNIE -->
+        <section id="o-mnie" class="section-block">
+            <h2>O mnie i moich niezwykłych zainteresowaniach</h2>
+            <p>Mam 12 lat i moje zainteresowania różnią się od tego, czym interesuje się większość moich rówieśników. Nie kręcą mnie zwykłe rzeczy – od kilku lat bardzo mocno poświęcam się trzem niezwykłym pasjom: potężnym tornadom, tworzeniu własnych cosplayów oraz fascynującym pająkom.</p>
+            
+            <h3>Moja hodowla pająków</h3>
+            <p>Pająki zbieram odkąd pamiętam. Kiedy byłem młodszy, łapałem je na podwórku i obserwowałem w słoiku. Moje marzenie spełniło się niedawno, gdy pojechaliśmy z rodzicami do profesjonalnego sklepu zoologicznego w Krakowie. Droga bardzo mi się dłużyła, a serce waliło mi z emocji! Gdy w końcu wracałem do domu z moim własnym ptasznikiem – <strong>Brachypelma hamorii</strong> – byłem najszczęśliwszy na świecie. Dziś dbam o niego każdego dnia: kontroluję wilgotność w terrarium, dbam o odpowiednią temperaturę i regularnie go karmię, obserwując jak pięknie rośnie.</p>
+
+            <h3>Fascynacja tornadami</h3>
+            <p>Tornada i niszczycielska siła natury fascynują mnie od wczesnego dzieciństwa. Moja pokoikowa biblioteczka pęka w szwach od masy książek o meteorologii i ekstremalnych zjawiskach pogodowych. Każdą wolną chwilę spędzam na czytaniu o mechanizmach powstawania burz superszybowych oraz codziennie śledzę oficjalne strony i radary Polskich Łowców Burz.</p>
+
+            <h3>Moje Cosplaye i plany na FNAF</h3>
+            <p>Tworzeniem strojów (cosplayem) zainteresowałem się stosunkowo niedawno, ale stało się to moją ogromną pasją. Zbudowałem już całą masę unikalnych strojów, które idealnie na mnie pasują. Do ich budowy wykorzystuję głównie grubą tekturę oraz specjalną piankę tapicerską, którą następnie precyzyjnie obszywam materiałem. Mam już gotowy pełny kostium, który mogę na siebie założyć! Moim największym marzeniem na przyszłość jest pójście o krok dalej i skonstruowanie prawdziwego, działającego animatronika, zupełnie jak z gier Five Nights at Freddy’s (FNAF).</p>
+        </section>
+
+        <!-- SEKCOJA 2: GALERIA ZDJĘĆ -->
+        <section id="galeria" class="section-block">
+            <h2>Galeria Moich Projektów i Pająków</h2>
+            <div class="grid-layout">
+                <div class="card"><img src="foxy.jpg" alt="Cosplay Foxy"><p>Mój cosplay - Foxy</p></div>
+                <div class="card"><img src="fred.jpg" alt="Cosplay Freddy"><p>Mój cosplay - Freddy</p></div>
+                <div class="card"><img src="gablota.jpg" alt="Moja gablota"><p>Moje terrarium / gablota</p></div>
+                <div class="card"><img src="siren.jpg" alt="Cosplay Siren Head"><p>Cosplay Siren Head</p></div>
+                <div class="card"><img src="spring.jpg" alt="Cosplay Springtrap"><p>Mój zaawansowany cosplay - Springtrap</p></div>
+            </div>
+        </section>
+
+        <!-- SEKCOJA 3: FILMY -->
+        <section id="filmy" class="section-block">
+            <h2>Moje Materiały Wideo</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <h3>Wiesia</h3>
+                    <video controls><source src="wiesia.mp4" type="video/mp4"></video>
+                </div>
+                <div class="video-card">
+                    <h3>Tornada Edit</h3>
+                    <video controls><source src="tornada edit.mp4" type="video/mp4"></video>
+                </div>
+                <div class="video-card">
+                    <h3>Dymiarka</h3>
+                    <video controls><source src="dymiarka.mp4" type="video/mp4"></video>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKCOJA 4: PORADNIK COSPLAY -->
+        <section id="poradnik" class="section-block">
+            <h2>Jak samemu zrobić strój z kartonu i pianki? Poradnik krok po kroku</h2>
+            <ol class="guide-list">
+                <li><strong>Planowanie i szablony:</strong> Wybierz postać (np. z FNAF). Rozrysuj sobie części ciała na kartkach papieru jako szablony.</li>
+                <li><strong>Zbiórka materiałów:</strong> Przygotuj duże, sztywne kartony oraz arkusze pianki tapicerskiej, klej na gorąco i nożyk tapicerski.</li>
+                <li><strong>Wycinanie bazy:</strong> Przenieś szablony na karton, wytnij elementy i sklejaj je klejem na gorąco, tworząc konstrukcję.</li>
+                <li><strong>Profilowanie pianką:</strong> Obklej kartonowy szkielet pianką tapicerską, aby strój miał ładny kształt i był miękki.</li>
+                <li><strong>Obszywanie materiałem:</strong> Nałóż na piankę wybrany materiał i przymocuj go klejem lub igłą z nitką. Pamiętaj o otworach na oczy!</li>
+            </ol>
+        </section>
+
+        <!-- SEKCOJA 5: PAJĄKI -->
+        <section id="pajaki" class="section-block">
+            <h2>Najbardziej niebezpieczne pająki w Polsce i na świecie</h2>
+            <h3>W Polsce:</h3>
+            <ul>
+                <li><strong>Kolak południowy:</strong> Ukąszenie wywołuje silny ból, pieczenie oraz objawy zatrucia organizmu.</li>
+                <li><strong>Tygrzyk paskowany:</strong> Rzadko kąsa, jego jad działa podobnie do jadu szerszenia. Wygląda jak osa.</li>
+                <li><strong>Sieciarz jaskiniowy:</strong> Żyje w ciemnych miejscach. Jego silne szczęki potrafią bolesne przebić skórę.</li>
+            </ul>
+            <h3>Na świecie:</h3>
+            <ul>
+                <li><strong>Ptasznik australijski:</strong> Jeden z najbardziej jadowitych pająków świata. Silny jad może być śmiertelny.</li>
+                <li><strong>Wałęsak brazylijski:</strong> Bardzo agresywny pająk wędrowny o silnej neurotoksynie.</li>
+                <li><strong>Czarna Wdowa:</strong> Posiada charakterystyczną czerwoną klepsydrę. Jej jad atakuje układ nerwowy.</li>
+            </ul>
+        </section>
+
+        <!-- SEKCOJA 6: HISTORIE I TORNADA -->
+        <section id="tornada" class="section-block">
+            <h2>Niesamowite historie ludzi i 10 najsilniejszych tornad</h2>
+            <h3>Przeżyli spotkanie z potworem</h3>
+            <p>Jedna z najbardziej niesamowitych historii dotyczy Williama Kellera z Kansas (1928 r.), który znalazł się bezpośrednio pod okiem tornada. Opisywał on, że w samym środku wiru panowała absolutna cisza, a ściany tornada były idealnie oświetlone przez nieustanne błyskawice wewnątrz lejka.</p>
+            <h3>10 najsilniejszych tornad zarejestrowanych na świecie:</h3>
+            <ol>
+                <li><strong>Tornado Tri-State (1925, USA)</strong> – Najbardziej zabójcze i najdłuższe tornado w historii.</li>
+                <li><strong>Tornado w Daulatpur-Saturia (1989, Bangladesz)</strong> – Najtragiczniejsze w skutkach tornado świata.</li>
+                <li><strong>Tornado w El Reno (2013, USA)</strong> – Rekordzista pod względem szerokości leja (4,2 km).</li>
+                <li><strong>Tornado w Bridge Creek-Moore (1999, USA)</strong> – Najwyższa prędkość wiatru: aż 484 km/h!</li>
+                <li><strong>Tornado w Joplin (2011, USA)</strong> – Jedno z najbardziej niszczycielskich tornad klasy EF5.</li>
+                <li><strong>Tornado w Jarrell (1997, USA)</strong> – Słynęło z niesamowitej siły – zrywało asfalt z dróg.</li>
+                <li><strong>Tornado w Xenia (1974, USA)</strong> – Zniszczyło połowę miasta podczas super-outbreaku.</li>
+                <li><strong>Tornado w Hackleburg (2011, USA)</strong> – Przemieszczało się z ogromną prędkością, niszcząc lasy.</li>
+                <li><strong>Tornado pod Lublinem (1931, Polska)</strong> – Najsilniejsze w historii Polski. Wiatr podnosił wagony kolejowe.</li>
+                <li><strong>Tornado w Udall (1955, USA)</strong> – Całkowicie wymazało małe miasteczko z mapy.</li>
+            </ol>
+        </section>
+
+        <!-- SEKCOJA 7: GALERIA TORNAD -->
+        <section id="galeria-tornad" class="section-block">
+            <h2>Dokumentacja Fotograficzna Tornad</h2>
+            <div class="grid-layout">
+                <div class="card"><img src="dominator.jpg" alt="Pojazd Dominator"><p>Pojazd łowców burz: Dominator</p></div>
+                <div class="card"><img src="elreno.jpg" alt="Tornado El Reno"><p>Potężne tornado w El Reno</p></div>
+                <div class="card"><img src="mapa tornad.jpg" alt="Aleja tornad mapa"><p>Mapa występowania tornad (Aleja Tornad)</p></div>
+                <div class="card"><img src="tornado.jpg" alt="Lej tornada"><p>Klasyczny, w pełni uformowany lej tornada</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projekt na 6 - Moje Pasje. Strona w pełni responsywna HTML/CSS.</p>
+    </footer>
+
+</body>
+</html>

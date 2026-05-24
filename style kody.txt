@@ -1,0 +1,186 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #222222;
+    transition: background 0.3s, color 0.3s;
+    line-height: 1.6;
+}
+
+/* STYLE DLA TRYBU CIEMNEGO */
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+}
+body.dark-mode header, body.dark-mode .card, body.dark-mode .video-card, body.dark-mode footer {
+    background-color: #1e1e1e !important;
+}
+body.dark-mode nav {
+    background-color: rgba(0, 0, 0, 0.75) !important;
+}
+body.dark-mode .card {
+    box-shadow: 0 5px 15px rgba(255, 152, 0, 0.1);
+}
+
+/* NAGŁÓWEK STRONY */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-bottom: 3px solid #d32f2f;
+}
+
+.header-controls {
+    display: flex;
+    align-items: center;
+}
+
+#theme-toggle {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    background-color: #222222;
+    color: #ffffff;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.05);
+}
+
+/* 2. EFEKT GLASSMORPHISM DLA MENU (PRZYKLEJONE NA GÓRZE) */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgba(51, 51, 51, 0.85);
+    padding: 5px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px); /* Rozmycie tła za menu */
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.nav-btn {
+    flex: 1 1 auto;
+    color: #ffffff;
+    padding: 12px 15px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #d32f2f;
+    border-radius: 4px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.section-block {
+    display: block;
+    margin-bottom: 60px;
+    padding-top: 40px; /* Większy odstęp, by menu nie zasłaniało nagłówków */
+}
+
+/* 3. NOWOCZESNE KARTY Z EFEKTEM UNIESIENIA (HOVER) */
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    max-width: 240px;
+    width: 100%;
+    justify-self: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Płynny ruch */
+}
+
+.card:hover {
+    transform: translateY(-8px); /* Uniesienie karty w górę */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15); /* Większy cień pod kartą */
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card p {
+    padding: 10px;
+    font-weight: bold;
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+/* FILMY WIDEO */
+.video-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.video-card {
+    flex: 1 1 calc(33.333% - 20px);
+    min-width: 250px;
+    max-width: 320px;
+    background-color: #f5f5f5;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.video-card video {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* ULEPSZENIE WYGLĄDU LIST */
+ol.guide-list li, ul li {
+    margin-bottom: 12px;
+    padding-left: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+    background-color: #f5f5f5;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+    header { flex-direction: column; gap: 15px; }
+    nav { flex-direction: column; position: static; } /* Na telefonie wyłączamy przyklejanie */
+    .video-card { flex: 1 1 100%; max-width: 100%; }
